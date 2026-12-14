@@ -1,0 +1,616 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* ========================================
+   1. VARIABEL WARNA
+======================================== */
+:root {
+    --utama: #263B34;
+    --sekunder: #344B42;
+    --hijau: #40584E;
+    --aksen: #D6C5A9;
+    --latar: #202F29;
+    --card: #2B3D35;
+    --input: #35483F;
+    --teks: #E8ECE8;
+    --teks-redup: #B8C4BC;
+    --garis: #46584E;
+}
+
+/* ========================================
+   2. DASAR WEBSITE
+======================================== */
+* {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+html, body {
+    min-height: 100%;
+}
+
+body,
+body.bg-light {
+    background: var(--latar) !important;
+    color: var(--teks) !important;
+    font-size: 14px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--teks) !important;
+    font-weight: 700;
+    letter-spacing: -.025em;
+}
+
+p, label, span {
+    color: inherit;
+}
+
+.text-dark {
+    color: var(--teks) !important;
+}
+
+.text-muted,
+.text-secondary {
+    color: var(--teks-redup) !important;
+}
+
+.text-primary {
+    color: #B9CDBF !important;
+}
+
+/* ========================================
+   3. NAVBAR
+======================================== */
+.navbar {
+    background: var(--utama) !important;
+    border: 0 !important;
+    box-shadow: 0 4px 18px rgba(0,0,0,.14);
+    padding: 14px 0;
+}
+
+.navbar .navbar-brand {
+    color: #F5F4EE !important;
+    font-weight: 800;
+    letter-spacing: -.02em;
+}
+
+.navbar .nav-link {
+    color: var(--teks) !important;
+    font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+    color: var(--aksen) !important;
+}
+
+/* ========================================
+   4. BACKGROUND
+======================================== */
+.bg-light,
+.bg-white {
+    background: var(--latar) !important;
+}
+
+.bg-primary,
+.bg-primary.bg-gradient {
+    background: var(--utama) !important;
+    color: var(--teks) !important;
+}
+
+/* ========================================
+   5. CARD
+======================================== */
+.card {
+    background: var(--card) !important;
+    color: var(--teks) !important;
+    border: 1px solid var(--garis) !important;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+
+.card-body {
+    background: var(--card) !important;
+    color: var(--teks) !important;
+}
+
+.card-header {
+    background: var(--sekunder) !important;
+    color: var(--teks) !important;
+    border-bottom: 1px solid var(--garis) !important;
+}
+
+.card-footer {
+    background: var(--sekunder) !important;
+    color: var(--teks) !important;
+    border-top: 1px solid var(--garis) !important;
+}
+
+/* ========================================
+   6. TOMBOL
+======================================== */
+.btn {
+    border-radius: 9px;
+    font-weight: 600;
+    transition: .2s ease;
+    padding: .55rem .9rem;
+}
+
+.btn-primary,
+.btn-primary:active {
+    background: var(--hijau) !important;
+    border-color: var(--hijau) !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover {
+    background: #506B5D !important;
+    border-color: #506B5D !important;
+}
+
+.btn-secondary {
+    background: var(--sekunder) !important;
+    border-color: var(--garis) !important;
+    color: var(--teks) !important;
+}
+
+.btn-info,
+.btn-warning {
+    background: var(--input) !important;
+    border-color: var(--garis) !important;
+    color: var(--teks) !important;
+}
+
+.btn-danger {
+    background: #69423F !important;
+    border-color: #80534E !important;
+    color: #fff !important;
+}
+
+.btn-outline-light {
+    color: var(--teks) !important;
+    border-color: var(--garis) !important;
+}
+
+.btn-outline-light:hover {
+    background: var(--sekunder) !important;
+}
+
+/* ========================================
+   7. TABEL
+======================================== */
+.table {
+    --bs-table-color: var(--teks);
+    --bs-table-bg: var(--card);
+    --bs-table-striped-bg: #304239;
+    --bs-table-striped-color: var(--teks);
+    --bs-table-hover-bg: #40584E;
+    --bs-table-hover-color: #fff;
+    border-color: var(--garis);
+}
+
+.table th,
+.table td {
+    padding: 13px 12px;
+    border-color: var(--garis) !important;
+    color: var(--teks) !important;
+}
+
+.table thead th {
+    background: var(--sekunder) !important;
+    color: #F5F4EE !important;
+    font-size: .78rem;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    white-space: nowrap;
+}
+
+.table-primary {
+    --bs-table-bg: var(--sekunder);
+    --bs-table-color: #fff;
+    --bs-table-border-color: var(--garis);
+}
+
+/* ========================================
+   8. FORM INPUT
+======================================== */
+.form-control,
+.form-select {
+    background: var(--input) !important;
+    color: var(--teks) !important;
+    border: 1px solid var(--garis) !important;
+    border-radius: 9px;
+    padding: 10px 14px;
+}
+
+.form-control::placeholder {
+    color: var(--teks-redup) !important;
+    opacity: .8;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: var(--input) !important;
+    color: var(--teks) !important;
+    border-color: #829A8B !important;
+    box-shadow: 0 0 0 .2rem rgba(130,154,139,.2);
+}
+
+.form-select option {
+    background: var(--sekunder);
+    color: var(--teks);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--teks);
+}
+
+/* ========================================
+   9. LINK
+======================================== */
+a {
+    color: #B9CDBF;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--aksen);
+}
+
+/* ========================================
+   10. BORDER DAN FOOTER
+======================================== */
+.border,
+.border-top,
+.border-bottom,
+.border-start,
+.border-end {
+    border-color: var(--garis) !important;
+}
+
+footer,
+footer.bg-white {
+    background: var(--utama) !important;
+    color: var(--teks-redup) !important;
+    border-top: 1px solid var(--garis) !important;
+}
+
+/* ========================================
+   11. ALERT DAN DROPDOWN
+======================================== */
+.alert {
+    background: var(--sekunder) !important;
+    color: var(--teks) !important;
+    border-color: var(--garis) !important;
+}
+
+.dropdown-menu {
+    background: var(--card);
+    border: 1px solid var(--garis);
+}
+
+.dropdown-item {
+    color: var(--teks);
+}
+
+.dropdown-item:hover {
+    background: var(--sekunder);
+    color: #fff;
+}
+
+/* ========================================
+   12. HEADING DAN HERO
+======================================== */
+.section-kicker {
+    display: inline-block;
+    color: var(--aksen) !important;
+    font-size: .69rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+    margin-bottom: .45rem;
+}
+
+.hero-panel {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--garis);
+    border-radius: 20px;
+    padding: clamp(24px,4vw,48px);
+    background: linear-gradient(120deg,#263B34 0%,#344B42 70%,#40584E 100%);
+}
+
+.hero-content {
+    max-width: 720px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-panel h1 {
+    font-size: clamp(2rem,4vw,3.1rem);
+    line-height: 1.12;
+    margin: .2rem 0 1rem;
+}
+
+.hero-panel p {
+    color: #D0D9D2;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.hero-mark {
+    position: absolute;
+    right: 5%;
+    top: 12%;
+    font-size: clamp(5rem, 13vw, 10rem);
+    opacity: 1 !important;
+    filter: none !important;
+    z-index: 2;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================================
+   13. PENCARIAN DAN STATISTIK
+======================================== */
+.search-panel {
+    display: flex;
+    gap: 10px;
+    max-width: 680px;
+    margin-top: 24px;
+}
+
+.search-panel .form-control {
+    background: #F1F2EC !important;
+    color: #263B34 !important;
+}
+
+.search-panel .form-control::placeholder {
+    color: #68766D !important;
+}
+
+.stat-card {
+    min-height: 130px;
+}
+
+.stat-number {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: #F3F4EE;
+    line-height: 1.1;
+}
+
+.stat-label {
+    font-weight: 700;
+    margin: 7px 0 2px;
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--sekunder);
+    color: var(--aksen);
+    font-size: 1.5rem;
+}
+
+/* ========================================
+   14. KARTU ALUMNI DAN PROFIL
+======================================== */
+.alumni-card .card-body {
+    padding: 22px;
+}
+
+.avatar-alumni,
+.profile-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: var(--sekunder);
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+.profile-top {
+    background: linear-gradient(130deg,var(--utama),var(--sekunder));
+}
+
+.profile-top p {
+    color: #D0D9D2;
+}
+
+.profile-top .text-muted {
+    color: #B8C4BC !important;
+}
+
+.profile-icon {
+    width: 66px;
+    height: 66px;
+    margin: 0 auto;
+    font-size: 2rem;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 12px;
+}
+
+.detail-grid > div {
+    background: var(--sekunder);
+    border: 1px solid var(--garis);
+    border-radius: 12px;
+    padding: 14px;
+    min-width: 0;
+}
+
+.detail-grid small {
+    display: block;
+    color: var(--teks-redup);
+    margin-bottom: 5px;
+}
+
+.detail-grid strong {
+    display: block;
+    overflow-wrap: anywhere;
+    color: var(--teks);
+}
+
+.year-pill {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 20px;
+    background: var(--sekunder);
+    color: var(--aksen);
+    font-weight: 700;
+    font-size: .8rem;
+}
+
+.form-note {
+    color: var(--teks-redup);
+    font-size: .82rem;
+}
+
+/* ========================================
+   15. PAGINATION
+======================================== */
+.pagination {
+    gap: 5px;
+}
+
+.pagination .page-item .page-link {
+    color: #E8ECE8 !important;
+    background-color: #263B34 !important;
+    border: 1px solid #46584E !important;
+    padding: 9px 18px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    margin: 0 3px !important;
+    box-shadow: none !important;
+    transition: all .2s ease;
+}
+
+.pagination .page-item .page-link:hover {
+    color: #263B34 !important;
+    background-color: #D6C5A9 !important;
+    border-color: #D6C5A9 !important;
+}
+
+.pagination .page-item.active .page-link {
+    color: #263B34 !important;
+    background-color: #D6C5A9 !important;
+    border-color: #D6C5A9 !important;
+}
+
+.pagination .page-item.disabled .page-link {
+    color: #AAB5AE !important;
+    background-color: #35483F !important;
+    border-color: #46584E !important;
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   16. RESPONSIVE / TAMPILAN HP
+======================================== */
+@media (max-width: 576px) {
+    .search-panel {
+        flex-direction: column;
+    }
+
+    .search-panel .btn {
+        width: 100%;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar .container {
+        gap: 8px;
+    }
+
+    .navbar .d-flex {
+        gap: .5rem !important;
+    }
+
+    .pagination .page-item .page-link {
+        padding: 8px 11px !important;
+        font-size: 12px;
+    }
+}
+
+
+/* ========================================
+   17. HEADER AKUN DAN MENU AKTIF
+======================================== */
+.navbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+.navbar-menu .nav-link {
+    border-radius: 9px;
+    padding: 9px 13px !important;
+    transition: .2s ease;
+}
+.navbar-menu .nav-link:hover {
+    background: rgba(214,197,169,.10);
+}
+.navbar-menu .nav-link.active {
+    background: var(--aksen) !important;
+    color: var(--utama) !important;
+    font-weight: 800;
+}
+.account-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #F5F4EE;
+    font-weight: 700;
+    padding: 5px 10px 5px 5px;
+    border: 1px solid rgba(214,197,169,.35);
+    border-radius: 999px;
+    white-space: nowrap;
+}
+a.account-label { color: #F5F4EE; }
+a.account-label:hover, a.account-label.account-active {
+    background: rgba(214,197,169,.14);
+    color: var(--aksen);
+}
+.account-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--aksen);
+    color: var(--utama);
+    font-size: .75rem;
+    font-weight: 800;
+}
+.navbar-menu .nav-logout { color: #F0D5D1 !important; }
+.wajib, .text-danger { color: #ff7777 !important; }
+@media (max-width: 767px) {
+    .navbar-inner { align-items: flex-start; flex-direction: column; }
+    .navbar-menu { width: 100%; }
+    .navbar-menu .nav-link { padding: 7px 9px !important; }
+}
+
+
+/* Statistik alumni di halaman Beranda */
+.chart-card { border: 1px solid rgba(47, 74, 63, .10); border-radius: 18px; box-shadow: 0 8px 24px rgba(32, 47, 41, .045); background: #fff; }
+.chart-card .card-body { padding: 1.35rem; }
+.chart-card h5 { color: var(--utama, #263B34); font-weight: 800; }
+.chart-wrap { position: relative; height: 290px; width: 100%; }
+.chart-doughnut { max-width: 390px; margin: 0 auto; height: 280px; }
+.chart-horizontal { height: 320px; }
+.chart-empty { min-height: 180px; display: grid; place-items: center; color: #7a8981; background: #f8f8f5; border-radius: 12px; padding: 1rem; text-align: center; }
+@media (max-width: 576px) { .chart-wrap { height: 250px; } .chart-horizontal { height: 300px; } .chart-card .card-body { padding: 1rem; } }
